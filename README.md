@@ -2,16 +2,20 @@
 
 Ett retroinspirerat arenaspel för **2–16 spelare på LAN**, en spelare per dator, med Practice och botar. Internet behövs inte när spelet är nedladdat.
 
-## Senaste version: 1.3.4
+## Senaste version: 1.4.0
 
-**[Ladda ner LAN Blaster för Windows x64](https://github.com/idainfront-ab/lan-blaster-downloads/releases/download/v1.3.4/LAN_Blaster_1.3.4_Windows.zip)**
+**[Ladda ner LAN Blaster för Windows x64](https://github.com/idainfront-ab/lan-blaster-downloads/releases/download/v1.4.0/LAN_Blaster_1.4.0_Windows.zip)**
 
-[Versionsnyheter](https://github.com/idainfront-ab/lan-blaster-downloads/releases/tag/v1.3.4) · [Kontrollsumma SHA-256](https://github.com/idainfront-ab/lan-blaster-downloads/releases/download/v1.3.4/LAN_Blaster_1.3.4_Windows.zip.sha256) · [Tidigare versioner](https://github.com/idainfront-ab/lan-blaster-downloads/releases)
+[Versionsnyheter](https://github.com/idainfront-ab/lan-blaster-downloads/releases/tag/v1.4.0) · [Kontrollsumma SHA-256](https://github.com/idainfront-ab/lan-blaster-downloads/releases/download/v1.4.0/LAN_Blaster_1.4.0_Windows.zip.sha256) · [Tidigare versioner](https://github.com/idainfront-ab/lan-blaster-downloads/releases)
 
-## Nytt i 1.3.4
+## Nytt i 1.4.0
 
-- Sen anslutning är förvald för vanliga LAN-matcher med standardregler. Värden kan stänga av **Allow joining in progress** i **Match settings**. Sparade regelpaket behåller sitt val.
-- **Watch / join** fungerar från LAN-listan även om den sista platsen redan används av en bot. En gäst kan ta botens plats vid nästa Classic-runda eller vid en säker respawn i Deathmatch.
+- **Internet** öppnar privata rum på en dedikerad server. Skapa ett rum med den valda banan, reglerna och spelarantalet. Dela koden så att vänner kan ansluta. Matchen startar när det valda antalet spelare är redo.
+- Serverlistan har en förvald LAN Blaster-server och stöd för att spara egna HTTPS-adresser. En kod hör till servern som utfärdade den.
+- Synliga rum visas för andra på den valda servern och går att ansluta till direkt i listan. Privata rum kräver kod. Listan visar även om ett synligt rum är fullt eller spelar.
+- Lobbyn anger om matchen spelas över LAN eller Internet. Tournament är dolt från huvudmenyn.
+- Internetprov loggar ping, variation i ping, tillförlitlig ENet-paketförlust och glapp mellan speluppdateringar. Klientrapporten heter `online-network.jsonl` i spelets Godot-datamapp.
+- Spelets uppdateringar fortsätter att hämtas från den vanliga GitHub-sidan.
 
 ## Kom igång
 
