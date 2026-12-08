@@ -2,20 +2,19 @@
 
 Ett retroinspirerat arenaspel för **2–16 spelare på LAN**, en spelare per dator, med Practice och botar. Internet behövs inte när spelet är nedladdat.
 
-## Senaste version: 1.4.0
+## Senaste version: 1.4.1
 
-**[Ladda ner LAN Blaster för Windows x64](https://github.com/idainfront-ab/lan-blaster-downloads/releases/download/v1.4.0/LAN_Blaster_1.4.0_Windows.zip)**
+**[Ladda ner LAN Blaster för Windows x64](https://github.com/idainfront-ab/lan-blaster-downloads/releases/download/v1.4.1/LAN_Blaster_1.4.1_Windows.zip)**
 
-[Versionsnyheter](https://github.com/idainfront-ab/lan-blaster-downloads/releases/tag/v1.4.0) · [Kontrollsumma SHA-256](https://github.com/idainfront-ab/lan-blaster-downloads/releases/download/v1.4.0/LAN_Blaster_1.4.0_Windows.zip.sha256) · [Tidigare versioner](https://github.com/idainfront-ab/lan-blaster-downloads/releases)
+[Versionsnyheter](https://github.com/idainfront-ab/lan-blaster-downloads/releases/tag/v1.4.1) · [Kontrollsumma SHA-256](https://github.com/idainfront-ab/lan-blaster-downloads/releases/download/v1.4.1/LAN_Blaster_1.4.1_Windows.zip.sha256) · [Tidigare versioner](https://github.com/idainfront-ab/lan-blaster-downloads/releases)
 
-## Nytt i 1.4.0
+## Nytt i 1.4.1
 
-- **Internet** öppnar privata rum på en dedikerad server. Skapa ett rum med den valda banan, reglerna och spelarantalet. Dela koden så att vänner kan ansluta. Matchen startar när det valda antalet spelare är redo.
-- Serverlistan har en förvald LAN Blaster-server och stöd för att spara egna HTTPS-adresser. En kod hör till servern som utfärdade den.
-- Synliga rum visas för andra på den valda servern och går att ansluta till direkt i listan. Privata rum kräver kod. Listan visar även om ett synligt rum är fullt eller spelar.
-- Lobbyn anger om matchen spelas över LAN eller Internet. Tournament är dolt från huvudmenyn.
-- Internetprov loggar ping, variation i ping, tillförlitlig ENet-paketförlust och glapp mellan speluppdateringar. Klientrapporten heter `online-network.jsonl` i spelets Godot-datamapp.
-- Spelets uppdateringar fortsätter att hämtas från den vanliga GitHub-sidan.
+- **Multiplayer** samlar LAN och Internet. Practice ligger kvar i huvudmenyn.
+- Skapa ett namngivet Internet-rum. Välj bana, spelläge, regler och botar i lobbyn. Lobbyledaren startar matchen när spelarna är redo.
+- Följ en pågående match med **Watch** eller använd **Join** när rummet kan ta emot en spelare. En ny spelare kan ta över en botplats.
+- Rumslistan skiljer på lobby, pågående match och resultat. Spela igen med samma rumskod, eller stäng rummet från lobbyn.
+- Windows-uppdateraren kan använda Windows certifikatlager om spelets GitHub-anslutning misslyckas. Uppdateringskällan och kontrollen av paketets SHA-256 är desamma.
 
 ## Kom igång
 
