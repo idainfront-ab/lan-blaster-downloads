@@ -2,19 +2,17 @@
 
 Ett retroinspirerat arenaspel för **2–16 spelare på LAN**, en spelare per dator, med Practice och botar. Internet behövs inte när spelet är nedladdat.
 
-## Senaste version: 1.4.1
+## Senaste version: 1.4.2
 
-**[Ladda ner LAN Blaster för Windows x64](https://github.com/idainfront-ab/lan-blaster-downloads/releases/download/v1.4.1/LAN_Blaster_1.4.1_Windows.zip)**
+**[Ladda ner LAN Blaster för Windows x64](https://github.com/idainfront-ab/lan-blaster-downloads/releases/download/v1.4.2/LAN_Blaster_1.4.2_Windows.zip)**
 
-[Versionsnyheter](https://github.com/idainfront-ab/lan-blaster-downloads/releases/tag/v1.4.1) · [Kontrollsumma SHA-256](https://github.com/idainfront-ab/lan-blaster-downloads/releases/download/v1.4.1/LAN_Blaster_1.4.1_Windows.zip.sha256) · [Tidigare versioner](https://github.com/idainfront-ab/lan-blaster-downloads/releases)
+[Versionsnyheter](https://github.com/idainfront-ab/lan-blaster-downloads/releases/tag/v1.4.2) · [Kontrollsumma SHA-256](https://github.com/idainfront-ab/lan-blaster-downloads/releases/download/v1.4.2/LAN_Blaster_1.4.2_Windows.zip.sha256) · [Tidigare versioner](https://github.com/idainfront-ab/lan-blaster-downloads/releases)
 
-## Nytt i 1.4.1
+## Nytt i 1.4.2
 
-- **Multiplayer** samlar LAN och Internet. Practice ligger kvar i huvudmenyn.
-- Skapa ett namngivet Internet-rum. Välj bana, spelläge, regler och botar i lobbyn. Lobbyledaren startar matchen när spelarna är redo.
-- Följ en pågående match med **Watch** eller använd **Join** när rummet kan ta emot en spelare. En ny spelare kan ta över en botplats.
-- Rumslistan skiljer på lobby, pågående match och resultat. Spela igen med samma rumskod, eller stäng rummet från lobbyn.
-- Windows-uppdateraren kan använda Windows certifikatlager om spelets GitHub-anslutning misslyckas. Uppdateringskällan och kontrollen av paketets SHA-256 är desamma.
+- **Lobby chat** finns i både LAN och Internet. Skriv ett meddelande och tryck Enter eller **Send**.
+- Efter anslutning till en pågående match skickas spelkommandon från spelarens första egna levande figur. När platsen tas över visas spelarens namn och valda figur samt en **DU**-pil.
+- Lobbyn och åskådarläget visar när spelaren får gå in. Deathmatch använder säker respawn, Classic släpper in spelaren vid nästa runda och övriga spellägen vid nästa match.
 
 ## Kom igång
 
